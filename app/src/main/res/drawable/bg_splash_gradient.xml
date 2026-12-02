@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Degrade mta3 l-khalfiya mta3 SplashScreen men bleu nuit l rouge corail -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="135"
+        android:startColor="@color/bleu_nuit"
+        android:centerColor="#FF5A2A3A"
+        android:endColor="@color/rouge_corail"
+        android:type="linear" />
+</shape>
