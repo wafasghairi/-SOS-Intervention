@@ -45,3 +45,5 @@ public class Expert {
 // feat: definition de la palette de couleurs Theme Color.java
 
 // feat: definition de la palette de couleurs Theme Color.java
+
+// ajout des couleurs dans Color.java
