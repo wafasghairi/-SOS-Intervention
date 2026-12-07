@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Asami w nosos l-application (SOS Intervention) -->
+    <string name="app_name">SOS Intervention</string>
+    <string name="splash_slogan">Une urgence ? On arrive.</string>
+    <string name="search_hint">Rechercher par nom ou spécialité…</string>
+    <string name="switch_disponibles">Afficher uniquement les disponibles</string>
+    <string name="empty_results">Aucun résultat</string>
+    <string name="btn_carte">Carte</string>
+    <string name="default_pos_toast">Position par défaut : Sousse</string>
+</resources>
