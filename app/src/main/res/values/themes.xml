@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme l-application b mode sombre bla ActionBar -->
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/bleu_nuit</item>
+        <item name="colorAccent">@color/rouge_corail</item>
+        <item name="android:windowBackground">@color/black_background</item>
+        <item name="android:statusBarColor">@color/bleu_nuit</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>
