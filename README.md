@@ -2,11 +2,11 @@
 
 Application Android native d'annuaire pour les experts et intervenants spécialisés dans les urgences domestiques (plomberie, serrurerie, électricité, climatisation, télécom, vitrerie, réparation de machines à café).
 
-## 👥 Membres du Groupe
+## Membres du Groupe
 
-- **Wafa Sghairi** (Carte Google Maps `MapActivity`, Splash Screen `SplashActivity`, initialisation du projet)
-- **Emna Ben Ali** (Modèle `Expert`, Barre de recherche dynamique, Chips de catégories rapides, layouts XML)
-- **Fatma Ben Salem** (`ExpertAdapter`, affichage conditionnel, calcul de distance GPS réelle, `DetailActivity` & Intents)
+- **Wafa Sghairi** 
+- **Emna Ben Ali** 
+- **Fatma Ben Salem** 
 
 ## 🚀 Fonctionnalités
 
@@ -26,8 +26,3 @@ Application Android native d'annuaire pour les experts et intervenants spéciali
 2. Activez le SDK **Maps SDK for Android**.
 3. Obtenez votre clé API et ajoutez la variable `MAPS_API_KEY` dans votre fichier `.env` local (qui est ignoré par Git).
 
-## 📝 Structure des Commits du Groupe
-
-- `Wafa Sghairi` : Commits liés à l'architecture initiale, au Splash Screen, et à l'intégration de Google Maps.
-- `Emna Ben Ali` : Commits liés au modèle de données, aux layouts XML d'items, à la barre de recherche et aux filtres par spécialités.
-- `Fatma Ben Salem` : Commits liés à l'adaptateur personnalisée `ExpertAdapter`, aux calculs de géolocalisation GPS, aux tests et à l'activité de détail.
